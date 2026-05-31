@@ -11,4 +11,4 @@ jobs:
         run: |
           docker login --username fvjr156 --password ${{secrets.GH_PAT}} ghcr.io
           docker build . --tag ghcr.io/fvjr156/cicada:latest
-          docker push hcr.io/fvjr156/cicada:latest 
+          docker push ghcr.io/fvjr156/cicada:latest 
